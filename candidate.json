@@ -1,0 +1,73 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-002495",
+  "title": "Coexistence of stripe order and d-wave superconductivity in the three-band Emery model",
+  "status": "partially_resolved",
+  "contribution_type": "superexchange_verification_uhfb_bdg_dataset_audit_and_pairing_sign_diagnosis",
+  "arithmetic": "exact_python_fractions_and_stdlib_math_zero_external_dependencies",
+  "model_parameters": {
+    "tpd_eV": 1.3,
+    "Ud_eV": 8.0,
+    "Up_eV": 4.0,
+    "alpha_sc": 1.0,
+    "temp_eV": 0.015,
+    "tpp_eV": [0.5, 0.65],
+    "delta_pd_eV": [2.0, 2.5, 3.0, 3.5, 4.0, 4.4],
+    "dopings": [0.0625, 0.1, 0.125, 0.15625, 0.1875, 0.22],
+    "stripe_periods": [4, 6, 8],
+    "ly": 2,
+    "nkx": 12,
+    "nky": 12
+  },
+  "superexchange_audit": {
+    "formula": "J_eff = (4 * tpd^4 / delta_pd^2) * (1 / Ud + 2 / (2 * delta_pd + Up))",
+    "max_abs_error_eV": 4.752e-9,
+    "jeff_range_eV": [0.16596655, 1.0710375]
+  },
+  "bdg_pairing_sign_audit": {
+    "source_file": "data/solve.cpp.gz",
+    "source_lines": [658, 668],
+    "defect": "Singlet pairing update multiplies positive sum_n u_n v_n^* (1 - f(E_n)) by -0.5 * vpair * 0.5, making the effective pairing interaction repulsive.",
+    "test_s_num": 0.2236066476,
+    "test_s_ana": 0.2236066476,
+    "test_out_dx_over_delta": -0.559017,
+    "max_d_wave_amp_all_runs": 1e-7,
+    "max_pdw_amp_all_runs": 0.0,
+    "superconducting_coexistence_claimed": false
+  },
+  "dataset_audit": {
+    "manifest_artifacts_verified": 4,
+    "phase_diagram_rows": 72,
+    "production_runs": 1080,
+    "smoke_runs": 5,
+    "max_hole_conservation_err": 1e-5,
+    "max_nd_plus_2np_err": 1.952e-5,
+    "max_cu_charge_x_err": 5e-7,
+    "max_cu_dwave_x_err": 1e-7,
+    "runs_converged": 1050,
+    "runs_non_converged": 30,
+    "non_converged_all_tpp": 0.5,
+    "max_non_converged_residual": 0.00014376,
+    "phase_diagram_winners_converged": 71,
+    "winner_recheck_exact": 69,
+    "winner_recheck_rounding_ties": 3,
+    "stripe_beats_uniform_points": 62,
+    "max_stripe_gain_over_uniform_eV": 0.018933,
+    "max_apparent_sc_gain_eV": 0.00454,
+    "max_charge_amp_minus_x_avg": 0.036268,
+    "monotonic_cu_hole_fraction_range": [0.6412, 0.7613]
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 bash verify.sh",
+    "check_output_sha256": "77dc026713b9f1fb948442147698605d4595d322017817fa606213a69513fe1f",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://doi.org/10.1103/PhysRevLett.58.2794",
+    "https://doi.org/10.1103/PhysRevB.48.9788",
+    "https://arxiv.org/abs/2104.00064",
+    "https://arxiv.org/abs/2306.12910"
+  ]
+}

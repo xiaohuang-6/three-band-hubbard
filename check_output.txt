@@ -1,0 +1,25 @@
+PC-002495 VERIFICATION PASSED
+manifest_artifacts_verified: 4/4
+production_rows: phase_diagram=72, runs=1080 (smoke: 1, 5)
+max_jeff_formula_err_eV: 4.752e-09
+max_hole_conservation_err: 1.000e-05
+max_nd_plus_2np_err: 1.952e-05
+max_cu_charge_x_err: 5.000e-07
+max_cu_dwave_x_err: 1.000e-07
+runs_converged: 1050/1080 (non_conv_tpp={0.5: 30}, max_residual=0.00014376)
+phase_diagram_converged: 71/72
+winner_recheck: exact=69/72, rounding_ties=3/72
+stripe_beats_uniform: 62/72 (max_gain_eV=0.018933)
+nominal_winners: {'stripe_antiphase_pdw': 20, 'stripe_inphase_dwave': 19, 'stripe_non_sc': 23, 'uniform_afm_pm': 7, 'uniform_dwave': 3}
+pairing_collapse: max_d_wave_amp=1.0e-07, max_d_wave_inphase=1.0e-07, max_pdw_amp=0.0e+00
+max_apparent_sc_gain_eV: 0.004540 (metastable HF basins, NOT pairing)
+max_charge_amp_minus_x_avg: 0.036268
+bdg_sign_audit: s_num=0.2236066476, s_ana=0.2236066476, out_dx_over_delta=-0.559017 (<0 repulsive)
+charge_transfer_table:
+  delta_pd=2.0 jeff=1.07103750 nd=0.7309 np=0.2055 nd_frac=0.6412 spin_amp=0.7364 charge_amp=0.0231
+  delta_pd=2.5 jeff=0.63468889 nd=0.7659 np=0.1880 nd_frac=0.6719 spin_amp=0.7681 charge_amp=0.0196
+  delta_pd=3.0 jeff=0.41254778 nd=0.7970 np=0.1724 nd_frac=0.6992 spin_amp=0.7956 charge_amp=0.0179
+  delta_pd=3.5 jeff=0.28613989 nd=0.8247 np=0.1586 nd_frac=0.7234 spin_amp=0.8214 charge_amp=0.0171
+  delta_pd=4.0 jeff=0.20825729 nd=0.8498 np=0.1461 nd_frac=0.7455 spin_amp=0.8439 charge_amp=0.0193
+  delta_pd=4.4 jeff=0.16596655 nd=0.8678 np=0.1370 nd_frac=0.7613 spin_amp=0.8571 charge_amp=0.0215
+tamper_tests_rejected: 12/12
